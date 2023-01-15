@@ -4,4 +4,4 @@
 
 # Helpful Links
 
-- [Damage Conversion Calc](https://www.poewiki.net/wiki/Damage_conversion)
+- [Damage Conversion Calculation](https://www.poewiki.net/wiki/Damage_conversion)
