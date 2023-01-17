@@ -51,13 +51,11 @@ Body Armour
     <td>(81 / 75 / 69)</td>
   </tr>
   <tr>
-    <td>+ mana</td>
-    <td>(81 / 75 / 69)</td>
+    <td>+ armour / armour_evasion / evasion / evasion_energy_shield</td>
+    <td>(79 / 69)</td>
+  </tr>
+  <tr>
+    <td>+ life_regen</td>
+    <td>(86 / 83 / 78 / 74 / 68)</td>
   </tr>
 </table>
-
-
-- \+ energy_shield + mana (78 / 62)
-- \+ mana (81 / 75 / 69)
-- \+ armour / armour_evasion / evasion / evasion_energy_shield (79 / 69)
-- \+ life_regen (86 / 83 / 78 / 74 / 68)
