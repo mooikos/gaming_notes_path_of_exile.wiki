@@ -2,6 +2,10 @@
 
 - [Freezing Pulse](Build-Freezing-Pulse)
 
+# Items
+
+- [Selection](Items-Selection)
+
 # Organization
 
 - [Keystones](Keystones)
