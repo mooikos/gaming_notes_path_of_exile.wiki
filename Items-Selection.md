@@ -32,6 +32,10 @@
     <td>(78 / 62)</td>
   </tr>
   <tr>
+    <td>+ life + (armour / evasion)</td>
+    <td>(78 / 62)</td>
+  </tr>
+  <tr>
     <td>% energy_shield + (armour / evasion)</td>
     <td>(86 / 84 / 72 / 60)</td>
   </tr>
@@ -41,10 +45,6 @@
   </tr>
   <tr>
     <td>+ energy_shield + (armour / evasion / mana)</td>
-    <td>(78 / 62)</td>
-  </tr>
-  <tr>
-    <td>+ life + (armour / evasion)</td>
     <td>(78 / 62)</td>
   </tr>
   <tr>
