@@ -39,12 +39,12 @@ Body Armour
     <td>(78 / 62)</td>
   </tr>
   <tr>
-    <td>+ strength / dexterity / intelligence</td>
-    <td>(82 / 74 / 66)</td>
-  </tr>
-  <tr>
     <td>+ energy_shield + mana</td>
     <td>(78 / 62)</td>
+  </tr>
+  <tr>
+    <td>+ strength / dexterity / intelligence</td>
+    <td>(82 / 74 / 66)</td>
   </tr>
   <tr>
     <td>+ mana</td>
