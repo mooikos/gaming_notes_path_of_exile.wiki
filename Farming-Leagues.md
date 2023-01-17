@@ -72,6 +72,9 @@ Synthesised Items
 Timeless Jewels / Timeless Splinters
 - [Legion](https://www.poewiki.net/wiki/Legion_league)
 
+Vaal Gems
+- [Incursion](https://www.poewiki.net/wiki/Incursion_room) (https://www.poewiki.net/wiki/Incursion_league)
+
 Veiled Items
 - [Betrayal](https://www.poewiki.net/wiki/Betrayal_league)
 
