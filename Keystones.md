@@ -2,8 +2,6 @@
 
 https://www.poewiki.net/wiki/Keystone
 
-reached: 
-
 # Tags
 
 accuracy
