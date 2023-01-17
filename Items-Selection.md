@@ -35,11 +35,11 @@ Body Armour
     <td>(86 / 84 / 72 / 60)</td>
   </tr>
   <tr>
-    <td>+ life + (armour / evasion)</td>
+    <td>+ energy_shield + mana</td>
     <td>(78 / 62)</td>
   </tr>
   <tr>
-    <td>+ energy_shield + mana</td>
+    <td>+ life + (armour / evasion)</td>
     <td>(78 / 62)</td>
   </tr>
   <tr>
