@@ -40,16 +40,16 @@
     <td>(86 / 84 / 72 / 60)</td>
   </tr>
   <tr>
-    <td>% increased_(armour / armour_evasion)</td>
-    <td>(86 / 84 / 72 / 60)</td>
-  </tr>
-  <tr>
     <td>+ energy_shield + (armour / evasion / mana)</td>
     <td>(78 / 62)</td>
   </tr>
   <tr>
     <td>+ strength / dexterity / intelligence</td>
     <td>(82 / 74 / 66)</td>
+  </tr>
+  <tr>
+    <td>% increased_(armour / armour_evasion)</td>
+    <td>(86 / 84 / 72 / 60)</td>
   </tr>
   <tr>
     <td>+ mana</td>
