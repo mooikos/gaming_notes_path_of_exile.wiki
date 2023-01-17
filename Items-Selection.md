@@ -73,11 +73,15 @@
     <td>(64 / 54 / 44)</td>
   </tr>
   <tr>
+    <td>% energy_shield</td>
+    <td>(84 / 72 / 60)</td>
+  </tr>
+  <tr>
     <td>+ level_minion_gems</td>
     <td>(75 / 14)</td>
   </tr>
   <tr>
-    <td>+ suppress_spell_damage </td>
+    <td>+ suppress_spell_damage / faster_start_energy_shield</td>
     <td>(85 / 76 / 68 / 57)</td>
   </tr>
   <tr>
