@@ -1,6 +1,6 @@
 # List
 
-[Extra Content Weights](https://www.poewiki.net/wiki/Extra_Content)
+[Extra Content Weights](https://www.poewiki.net/wiki/Ruthless_mode#Masters_and_league_content_mechanics)
 
 ## Items Reasons
 
