@@ -1,5 +1,9 @@
 # List
 
+[Extra Content Weights](https://www.poewiki.net/wiki/Extra_Content)
+
+## Items Reasons
+
 ??
 - [Betrayal](https://www.poewiki.net/wiki/Immortal_Syndicate_(Ruthless)) (https://www.poewiki.net/wiki/Betrayal_league)
 - [Beast Crafting](https://www.poewiki.net/wiki/Beastcrafting_(Ruthless)) (https://www.poewiki.net/wiki/Bestiary_league)
