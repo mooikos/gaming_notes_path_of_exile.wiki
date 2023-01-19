@@ -78,6 +78,10 @@
 
 <table>
   <tr>
+    <th>prefix</th>
+    <th></th>
+  </tr>
+  <tr>
     <td>+ life</td>
     <td>(64 / 54 / 44)</td>
   </tr>
@@ -88,18 +92,6 @@
   <tr>
     <td>+ level_minion_gems</td>
     <td>(75 / 14)</td>
-  </tr>
-  <tr>
-    <td>+ suppress_spell_damage / faster_start_energy_shield</td>
-    <td>(85 / 76 / 68 / 57)</td>
-  </tr>
-  <tr>
-    <td>% chaos_resistence</td>
-    <td>(81 / 65 / 56 / 44)</td>
-  </tr>
-  <tr>
-    <td>% resistence_element</td>
-    <td>(84 / 72 / 60 / xx)</td>
   </tr>
   <tr>
     <td>+ life + energy_shield</td>
@@ -118,14 +110,6 @@
     <td>(46 / 38)</td>
   </tr>
   <tr>
-    <td>+ intelligence</td>
-    <td>(85 / 82 / 74 / 66)</td>
-  </tr>
-  <tr>
-    <td>+ strength / dexterity</td>
-    <td>(82 / 74 / 66)</td>
-  </tr>
-  <tr>
     <td>% increased_(armour / armour_evasion)</td>
     <td>(84 / 72 / 60)</td>
   </tr>
@@ -134,12 +118,37 @@
     <td>(81 / 75 / 69)</td>
   </tr>
   <tr>
-    <td>% life_regeneration</td>
-    <td>(85 / 76 / 68)</td>
-  </tr>
-  <tr>
     <td>+ armour / armour_evasion / evasion</td>
     <td>(51 / 43)</td>
+  </tr>
+
+  <tr>
+    <th>suffix</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>% chaos_resistence</td>
+    <td>(81 / 65 / 56 / 44)</td>
+  </tr>
+  <tr>
+    <td>+ suppress_spell_damage / faster_start_energy_shield</td>
+    <td>(85 / 76 / 68 / 57)</td>
+  </tr>
+  <tr>
+    <td>% resistence_element</td>
+    <td>(84 / 72 / 60 / xx)</td>
+  </tr>
+  <tr>
+    <td>+ intelligence</td>
+    <td>(85 / 82 / 74 / 66)</td>
+  </tr>
+  <tr>
+    <td>+ strength / dexterity</td>
+    <td>(82 / 74 / 66)</td>
+  </tr>
+  <tr>
+    <td>% life_regeneration</td>
+    <td>(85 / 76 / 68)</td>
   </tr>
   <tr>
     <td>+ accuracy</td>
