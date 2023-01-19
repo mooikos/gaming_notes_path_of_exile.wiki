@@ -90,6 +90,10 @@
     <td>(84 / 72 / 60)</td>
   </tr>
   <tr>
+    <td>+ energy_shield</td>
+    <td>(51 / 43 / 35)</td>
+  </tr>
+  <tr>
     <td>+ level_minion_gems</td>
     <td>(75 / 14)</td>
   </tr>
