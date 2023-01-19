@@ -114,7 +114,7 @@
     <td>(46 / 38)</td>
   </tr>
   <tr>
-    <td>% increased_(armour / armour_evasion)</td>
+    <td>% increased_(armour / armour_evasion / evasion)</td>
     <td>(84 / 72 / 60)</td>
   </tr>
   <tr>
@@ -203,6 +203,10 @@
   <tr>
     <td>% increased_(armour / armour_evasion / evasion)</td>
     <td>(84 / 72 / 60)</td>
+  </tr>
+  <tr>
+    <td>+ mana</td>
+    <td>(81 / 75 / 69)</td>
   </tr>
   <tr>
     <td>+ armour / armour_evasion / evasion</td>
