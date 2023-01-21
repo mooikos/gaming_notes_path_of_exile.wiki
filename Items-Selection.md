@@ -9,35 +9,35 @@
   </tr>
   <tr>
     <td>+ life</td>
-    <td>(86 / 81 / 73 / 64 / 54)</td>
+    <td>(86 / 81 / 73 / xx / xx)</td>
   </tr>
   <tr>
     <td>% energy_shield</td>
-    <td>(86 / 84 / 72 / 60)</td>
+    <td>(86 / 84 / 72 / xx)</td>
   </tr>
   <tr>
     <td>+ energy_shield</td>
-    <td>(75 / 69 / 60 / 51)</td>
+    <td>(75 / 69 / xx / xx)</td>
   </tr>
   <tr>
     <td>+ life + energy_shield</td>
-    <td>(78 / 62)</td>
+    <td>(78 / xx)</td>
   </tr>
   <tr>
     <td>+ life + (armour / evasion)</td>
-    <td>(78 / 62)</td>
+    <td>(78 / xx)</td>
   </tr>
   <tr>
     <td>% energy_shield + (armour / evasion)</td>
-    <td>(86 / 84 / 72 / 60)</td>
+    <td>(86 / 84 / 72 / xx)</td>
   </tr>
   <tr>
     <td>+ energy_shield + (armour / evasion / mana)</td>
-    <td>(78 / 62)</td>
+    <td>(78 / xx)</td>
   </tr>
   <tr>
     <td>% increased_(armour / armour_evasion / evasion)</td>
-    <td>(86 / 84 / 72 / 60)</td>
+    <td>(86 / 84 / 72 / xx)</td>
   </tr>
   <tr>
     <td>+ mana</td>
@@ -54,19 +54,19 @@
   </tr>
   <tr>
     <td>% chaos_resistence</td>
-    <td>(81 / 65 / 56 / 44)</td>
+    <td>(81 / xx / xx / xx)</td>
   </tr>
   <tr>
     <td>% physical_damage_reduction / + suppress_spell_damage / % faster_start_energy_shield</td>
-    <td>(85 / 76 / 68 / 57)</td>
+    <td>(85 / 76 / 68 / xx)</td>
   </tr>
   <tr>
     <td>% resistence_element</td>
-    <td>(84 / 72 / 60 / xx)</td>
+    <td>(84 / 72 / xx / xx)</td>
   </tr>
   <tr>
     <td>+ strength / dexterity / intelligence</td>
-    <td>(82 / 74 / 66)</td>
+    <td>(82 / 74 / xx)</td>
   </tr>
   <tr>
     <td>+ life_regen</td>
@@ -83,23 +83,23 @@
   </tr>
   <tr>
     <td>+ life</td>
-    <td>(64 / 54 / 44)</td>
+    <td>(64 / xx / xx)</td>
   </tr>
   <tr>
     <td>% energy_shield</td>
-    <td>(84 / 72 / 60)</td>
+    <td>(84 / 72 / xx)</td>
   </tr>
   <tr>
     <td>+ energy_shield</td>
-    <td>(51 / 43 / 35)</td>
+    <td>(51 / xx / xx)</td>
   </tr>
   <tr>
     <td>+ level_minion_gems</td>
-    <td>(75 / 14)</td>
+    <td>(75 / xx)</td>
   </tr>
   <tr>
     <td>+ life + energy_shield</td>
-    <td>(62 / 46)</td>
+    <td>(62 / xx)</td>
   </tr>
   <tr>
     <td>+ life + (armour / evasion)</td>
@@ -107,15 +107,15 @@
   </tr>
   <tr>
     <td>% energy_shield + (armour / evasion)</td>
-    <td>(84 / 72 / 60)</td>
+    <td>(84 / 72 / xx)</td>
   </tr>
   <tr>
     <td>+ energy_shield + (armour / evasion / mana)</td>
-    <td>(46 / 38)</td>
+    <td>(46 / xx)</td>
   </tr>
   <tr>
     <td>% increased_(armour / armour_evasion / evasion)</td>
-    <td>(84 / 72 / 60)</td>
+    <td>(84 / 72 / xx)</td>
   </tr>
   <tr>
     <td>+ mana</td>
@@ -123,7 +123,7 @@
   </tr>
   <tr>
     <td>+ armour / armour_evasion / evasion</td>
-    <td>(51 / 43)</td>
+    <td>(51 / xx)</td>
   </tr>
 
   <tr>
@@ -132,23 +132,23 @@
   </tr>
   <tr>
     <td>% chaos_resistence</td>
-    <td>(81 / 65 / 56 / 44)</td>
+    <td>(81 / xx / xx / xx)</td>
   </tr>
   <tr>
     <td>+ suppress_spell_damage / faster_start_energy_shield</td>
-    <td>(85 / 76 / 68 / 57)</td>
+    <td>(85 / 76 / 68 / xx)</td>
   </tr>
   <tr>
     <td>% resistence_element</td>
-    <td>(84 / 72 / 60 / xx)</td>
+    <td>(84 / 72 / xx / xx)</td>
   </tr>
   <tr>
     <td>+ intelligence</td>
-    <td>(85 / 82 / 74 / 66)</td>
+    <td>(85 / 82 / 74 / xx)</td>
   </tr>
   <tr>
     <td>+ strength / dexterity</td>
-    <td>(82 / 74 / 66)</td>
+    <td>(82 / 74 / xx)</td>
   </tr>
   <tr>
     <td>% life_regeneration</td>
@@ -156,7 +156,7 @@
   </tr>
   <tr>
     <td>+ accuracy</td>
-    <td>(85 / 75 / 60)</td>
+    <td>(85 / 75 / xx)</td>
   </tr>
 </table>
 
@@ -169,15 +169,15 @@
   </tr>
   <tr>
     <td>+ life</td>
-    <td>(54 / 44 / 34)</td>
+    <td>(54 / xx / xx)</td>
   </tr>
   <tr>
     <td>% energy_shield</td>
-    <td>(84 / 72 / 60)</td>
+    <td>(84 / 72 / xx)</td>
   </tr>
   <tr>
     <td>+ energy_shield</td>
-    <td>(43 / 35)</td>
+    <td>(43 / xx)</td>
   </tr>
   <tr>
     <td>+ physical_damage_attacks</td>
@@ -193,16 +193,16 @@
   </tr>
   <tr>
     <td>% energy_shield + (armour / evasion)</td>
-    <td>(84 / 72 / 60)</td>
+    <td>(84 / 72 / xx)</td>
   </tr>
   <tr>
     <td>+ energy_shield + (armour / evasion / mana)</td>
-    <td>(46 / 38)</td>
+    <td>(46 / xx)</td>
   </tr>
   <tr>
   <tr>
     <td>% increased_(armour / armour_evasion / evasion)</td>
-    <td>(84 / 72 / 60)</td>
+    <td>(84 / 72 / xx)</td>
   </tr>
   <tr>
     <td>+ mana</td>
@@ -219,30 +219,101 @@
   </tr>
   <tr>
     <td>% chaos_resistence</td>
-    <td>(81 / 65 / 56 / 44)</td>
+    <td>(81 / xx / xx / xx)</td>
   </tr>
   <tr>
     <td>% life_regen / + suppress_spell_damage / energy_shield_recharge_rate</td>
-    <td>(85 / 76 / 68 / 57)</td>
+    <td>(85 / 76 / 68 / xx)</td>
   </tr>
   <tr>
     <td>% resistence_element</td>
-    <td>(84 / 72 / 60 / xx)</td>
+    <td>(84 / 72 / xx / xx)</td>
   </tr>
   <tr>
     <td>% attack_speed</td>
-    <td>(76 / 22)</td>
+    <td>(76 / xx)</td>
   </tr>
   <tr>
     <td>+ dexterity</td>
-    <td>(85 / 82 / 74 / 66)</td>
+    <td>(85 / 82 / 74 / xx)</td>
   </tr>
   <tr>
     <td>+ strength / intelligence</td>
-    <td>(82 / 74 / 66)</td>
+    <td>(82 / 74 / xx)</td>
   </tr>
   <tr>
     <td>+ accuracy</td>
-    <td>(85 / 75 / 60)</td>
+    <td>(85 / 75 / xx)</td>
+  </tr>
+</table>
+
+## Boots
+
+<table>
+  <tr>
+    <th>prefix</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>% movement_speed</td>
+    <td>(86 / xx / xx / xx)</td>
+  </tr>
+  <tr>
+    <td>+ life</td>
+    <td>(54 / xx / xx)</td>
+  </tr>
+  <tr>
+    <td>% energy_shield</td>
+    <td>(84 / 72 / xx)</td>
+  </tr>
+  <tr>
+    <td>+ energy_shield</td>
+    <td>(43 / xx)</td>
+  </tr>
+  <tr>
+    <td>+ life + (armour / evasion)</td>
+    <td>(46)</td>
+  </tr>
+  <tr>
+    <td>% energy_shield + (armour / evasion)</td>
+    <td>(84 / 72 / xx)</td>
+  </tr>
+  <tr>
+    <td>+ energy_shield + (armour / evasion / mana)</td>
+    <td>(46 / xx)</td>
+  </tr>
+  <tr>
+  <tr>
+    <td>% increased_(armour / armour_evasion / evasion)</td>
+    <td>(84 / 72 / xx)</td>
+  </tr>
+  <tr>
+    <td>+ mana</td>
+    <td>(81 / 75 / 69)</td>
+  </tr>
+  <tr>
+    <td>+ armour / armour_evasion / evasion</td>
+    <td>(43)</td>
+  </tr>
+
+  <tr>
+    <th>suffix</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>% chaos_resistence</td>
+    <td>(81 / xx / xx / xx)</td>
+  </tr>
+  <tr>
+    <td>% life_regen / + suppress_spell_damage / energy_shield_recharge_rate</td>
+    <td>(85 / 76 / 68 / xx)</td>
+  </tr>
+  <tr>
+    <td>% resistence_element</td>
+    <td>(84 / 72 / xx / xx)</td>
+  </tr>
+  <tr>
+    <td>+ strength / dexterity / intelligence</td>
+    <td>(82 / 74 / xx)</td>
   </tr>
 </table>
