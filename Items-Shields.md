@@ -72,11 +72,35 @@
     <td>(84 / 72 / xx / xx)</td>
   </tr>
   <tr>
+    <td>% critical_chance_spell</td>
+    <td>(76 / xx)</td>
+  </tr>
+  <tr>
+    <td>% attack_speed</td>
+    <td>(76 / xx)</td>
+  </tr>
+  <tr>
+    <td>% chance_to_block_spells</td>
+    <td>(84 / 71 / xx)</td>
+  </tr>
+  <tr>
     <td>% chance_to_block</td>
     <td>(86 / 77 / xx)</td>
   </tr>
   <tr>
     <td>+ strength / dexterity / intelligence</td>
     <td>(82 / 74 / xx)</td>
+  </tr>
+  <tr>
+    <td>accuracy</td>
+    <td>(75 / xx)</td>
+  </tr>
+  <tr>
+    <td>life_gained_on_block</td>
+    <td>(75 / xx)</td>
+  </tr>
+  <tr>
+    <td>% mana_regen</td>
+    <td>(76)</td>
   </tr>
 </table>
