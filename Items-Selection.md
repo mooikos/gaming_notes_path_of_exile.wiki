@@ -20,12 +20,16 @@
     <td>(75 / 69 / xx / xx)</td>
   </tr>
   <tr>
+    <td>+ level_melee_gems</td>
+    <td>(78 / xx)</td>
+  </tr>
+  <tr>
     <td>+ life + energy_shield</td>
     <td>(78 / xx)</td>
   </tr>
   <tr>
     <td>+ life + (armour / evasion)</td>
-    <td>(78 / xx)</td>
+    <td>(62)</td>
   </tr>
   <tr>
     <td>% energy_shield + (armour / evasion)</td>
@@ -45,7 +49,7 @@
   </tr>
   <tr>
     <td>+ armour / armour_evasion / evasion</td>
-    <td>(79 / 69)</td>
+    <td>(69)</td>
   </tr>
 
   <tr>
@@ -58,7 +62,7 @@
   </tr>
   <tr>
     <td>% physical_damage_reduction / + suppress_spell_damage / % faster_start_energy_shield</td>
-    <td>(85 / 76 / 68 / xx)</td>
+    <td>(86 / 77 / xx / xx)</td>
   </tr>
   <tr>
     <td>% resistence_element</td>
