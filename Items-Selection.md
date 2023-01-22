@@ -372,16 +372,32 @@
     <th></th>
   </tr>
   <tr>
+    <td>% max_elemental_resistences</td>
+    <td>(81 / 75)</td>
+  </tr>
+  <tr>
+    <td>% max_(chaos / cold / fire / lightning)_resistences</td>
+    <td>(81 / 75 / xx)</td>
+  </tr>
+  <tr>
+    <td>% elemental_resistences</td>
+    <td>(85 / xx / xx)</td>
+  </tr>
+  <tr>
     <td>% chaos_resistence</td>
     <td>(81 / xx / xx / xx)</td>
   </tr>
   <tr>
-    <td>% life_regen / + suppress_spell_damage / energy_shield_recharge_rate</td>
-    <td>(85 / 76 / 68 / xx)</td>
+    <td>% physical_damage_reduction / + suppress_spell_damage / energy_shield_recharge_rate</td>
+    <td>(86 / 77 / xx / xx)</td>
   </tr>
   <tr>
     <td>% resistence_element</td>
     <td>(84 / 72 / xx / xx)</td>
+  </tr>
+  <tr>
+    <td>% chance_to_block</td>
+    <td>(86 / 77 / xx)</td>
   </tr>
   <tr>
     <td>+ strength / dexterity / intelligence</td>
