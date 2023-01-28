@@ -1,5 +1,6 @@
 <table>
   <tr>
+    <th></th>
     <th>transportation</th>
     <th>fortification</th>
     <th>research</th>
