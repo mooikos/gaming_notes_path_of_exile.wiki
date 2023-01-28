@@ -7,104 +7,121 @@
   </tr>
   <tr>
     <td>aisling</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>2</td>
+    <td>1</td>
+    <td>3</td>
+    <td>4</td>
   </tr>
   <tr>
     <td>cameria</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>2</td>
+    <td>4</td>
+    <td>1</td>
+    <td>3</td>
   </tr>
   <tr>
     <td>elreon</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>2</td>
+    <td>3</td>
+    <td>1</td>
+    <td>4</td>
   </tr>
   <tr>
     <td>gravicious</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>2</td>
+    <td>3</td>
+    <td>??</td>
+    <td>1</td>
   </tr>
   <tr>
     <td>guff</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>2</td>
+    <td>3</td>
+    <td>1</td>
+    <td>4</td>
   </tr>
   <tr>
     <td>haku</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>3</td>
+    <td>2</td>
+    <td>??</td>
+    <td>4</td>
   </tr>
   <tr>
     <td>hillock</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>4</td>
+    <td>3</td>
+    <td>2</td>
+    <td>1</td>
   </tr>
   <tr>
     <td>it that fled</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>??</td>
+    <td>1</td>
+    <td>2</td>
+    <td>3</td>
   </tr>
   <tr>
     <td>janus</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>??</td>
+    <td>3</td>
+    <td>1</td>
+    <td>2</td>
   </tr>
   <tr>
     <td>jorgin</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>4</td>
+    <td>3</td>
+    <td>??</td>
+    <td>1</td>
   </tr>
   <tr>
     <td>korell</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>3</td>
+    <td>4</td>
+    <td>2</td>
+    <td>1</td>
   </tr>
   <tr>
     <td>leo</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>2</td>
+    <td>1</td>
+    <td>??</td>
+    <td>3</td>
   </tr>
   <tr>
     <td>riker</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>3</td>
+    <td>4</td>
+    <td>1</td>
+    <td>2</td>
   </tr>
   <tr>
     <td>rin</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>3</td>
+    <td>2</td>
+    <td>4</td>
+    <td>1</td>
   </tr>
   <tr>
     <td>tora</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>3</td>
+    <td>2</td>
+    <td>1</td>
+    <td>4</td>
   </tr>
   <tr>
     <td>vagan</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>2</td>
+    <td>??</td>
+    <td>4</td>
+    <td>1</td>
   </tr>
   <tr>
     <td>vorici</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>?</td>
+    <td>?</td>
+    <td>1</td>
+    <td>2</td>
   </tr>
 <table>
