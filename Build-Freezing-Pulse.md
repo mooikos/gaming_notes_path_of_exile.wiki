@@ -9,5 +9,5 @@
 
 # Alternative Possibilities
 
-- Convert Cold to Fire
+- [convert cold to fire](https://www.poewiki.net/wiki/Damage_conversion)
 - Disable Pierce with [snakepit](https://www.poewiki.net/wiki/Snakepit)
