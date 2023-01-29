@@ -13,6 +13,8 @@
 
 # Helpful Links
 
+- Making a build
+  - [video](https://www.youtube.com/watch?v=ad1om-AJoSw)
 - Ruthless
   - [Beast Crafting](https://www.poewiki.net/wiki/Beastcrafting_(Ruthless))
   - [Harvest](https://www.poewiki.net/wiki/List_of_harvest_crafting_options#Ruthless_mode)
