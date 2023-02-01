@@ -47,7 +47,7 @@
     <td>(xx / xx)</td>
   </tr>
   <tr>
-    <td>% critical_chance</td>
+    <td>% critical_chance_melee</td>
     <td>(73 / xx / xx)</td>
   </tr>
   <tr>
