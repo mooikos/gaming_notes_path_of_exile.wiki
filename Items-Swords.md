@@ -43,11 +43,11 @@
     <td>(82 / 76 / xx)</td>
   </tr>
   <tr>
-    <td>% bleeding / % bleeding_damage</td>
+    <td>% poison / % poison_damage</td>
     <td>(xx / xx)</td>
   </tr>
   <tr>
-    <td>% poison / % poison_damage</td>
+    <td>% bleeding / % bleeding_damage</td>
     <td>(xx / xx)</td>
   </tr>
   <tr>
