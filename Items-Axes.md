@@ -10,7 +10,7 @@
     <td>(83 / 73 / xx / xx / xx)</td>
   </tr>
   <tr>
-    <td>% elemental_damage</td>
+    <td>% elemental_damage_attacks</td>
     <td>(86 / 81 / xx / xx)</td>
   </tr>
   <tr>
