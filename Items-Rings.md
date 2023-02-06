@@ -37,15 +37,15 @@
     <td>(81 / xx / xx / xx)</td>
   </tr>
   <tr>
-    <td>% life_regen / + suppress_spell_damage / energy_shield_recharge_rate</td>
-    <td>(85 / 76 / 68 / xx)</td>
-  </tr>
-  <tr>
     <td>% resistence_element</td>
     <td>(84 / 72 / xx / xx)</td>
   </tr>
   <tr>
-    <td>+ strength / dexterity / intelligence</td>
+    <td>+ strength</td>
     <td>(82 / 74 / xx)</td>
+  </tr>
+  <tr>
+    <td>+ life_regen</td>
+    <td>(78 / 74 / xx)</td>
   </tr>
 </table>
