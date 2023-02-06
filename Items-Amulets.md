@@ -47,6 +47,18 @@
     <th></th>
   </tr>
   <tr>
+    <td>% (cold / fire / lightning)_damage</td>
+    <td>(xx / xx / xx)</td>
+  </tr>
+  <tr>
+    <td>% damage_over_time</td>
+    <td>(82 / 76 / xx)</td>
+  </tr>
+  <tr>
+    <td>% all_resistence</td>
+    <td>(85 / xx / xx / xx)</td>
+  </tr>
+  <tr>
     <td>% chaos_resistence</td>
     <td>(81 / xx / xx / xx)</td>
   </tr>
@@ -55,11 +67,31 @@
     <td>(84 / 72 / xx / xx)</td>
   </tr>
   <tr>
-    <td>+ strength</td>
+    <td>% cast_speed</td>
+    <td>(xx)</td>
+  </tr>
+  <tr>
+    <td>% critical_chance</td>
+    <td>(72 / xx)</td>
+  </tr>
+  <tr>
+    <td>% critical_multiplier</td>
+    <td>(74 / xx)</td>
+  </tr>
+  <tr>
+    <td>+ all_attribution)</td>
+    <td>(85 / 77 / xx / xx)</td>
+  </tr>
+  <tr>
+    <td>+ (strength / dexterity / intelligence)</td>
     <td>(82 / 74 / xx)</td>
   </tr>
   <tr>
     <td>+ life_regen</td>
-    <td>(78 / 74 / xx)</td>
+    <td>(74 / xx)</td>
+  </tr>
+  <tr>
+    <td>% mana_regen</td>
+    <td>(79 / xx)</td>
   </tr>
 </table>
