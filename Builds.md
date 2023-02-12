@@ -5,14 +5,6 @@ Absolution
 - Lightning
 - Minion
 
-Ancestral Protector
-- Totem
-- Physical
-
-Ancestral Warchief
-- Totem
-- Physical
-
 Animate Guardian
 - Spell
 - Physical
