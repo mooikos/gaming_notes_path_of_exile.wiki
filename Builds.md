@@ -23,9 +23,29 @@ Animate Weapon
 - Physical
 - Lingering Blades
 
+Arc
+- Spell
+- Lightning
+
+Arcanist Brand
+- Brand
+- Any
+
+Armageddon Brand
+- Brand
+- Fire
+
 Artillery Ballista
 - Totem
 - Fire
+
+Ball Lightning
+- Spell
+- Lightning
+
+Bane
+- Spell
+- Chaos Dot
 
 Barrage
 - Attack
@@ -66,6 +86,22 @@ Blast Rain
 - Attack
 - Fire
 
+Blazing Salve
+- Spell
+- Fire
+
+Blight
+- Spell
+- Chaos Dot
+
+Bodyswap
+- Spell
+- Fire
+
+Bone Snap
+- Spell
+- Cold
+
 Boneshatter
 - Attack
 - Physical
@@ -76,7 +112,7 @@ Burning Arrow
 
 Caustic Arrow
 - Attack
-- Chaos
+- Chaos Dot
 
 Charged Dash
 - Attack
@@ -94,9 +130,21 @@ Consecrated Path
 - Attack
 - Fire
 
+Contagion
+- Spell
+- Chaos Dot
+
 Corrupting Fever
 - Spell
-- Physical
+- Physical Dot
+
+Crackling Lance
+- Spell
+- Lightning
+
+Creeping Frost
+- Spell
+- Cold Dot
 
 Cremation
 - Spell
@@ -108,12 +156,21 @@ Cyclone
 
 Desecrate
 - Spell
-- Chaos
+- Chaos Dot
 - Corpse
 
 Detonate Dead
 - Spell
 - Fire
+
+Discharge
+- Spell
+- Elemental
+- Charge
+
+Divine Ire
+- Spell
+- Lightning
 
 Dominating Blow
 - Attack
@@ -140,9 +197,17 @@ Elemental Hit
 - Attack
 - Elemental
 
+Energy Blade
+- Spell
+- Lightning
+
 Ensnaring Arrow
 - Attack
 - Physical Bleeding
+
+Essence Drain
+- Spell
+- Chaos Dot
 
 Ethereal Knife
 - Spell
@@ -151,7 +216,7 @@ Ethereal Knife
 
 Explosive Arrow
 - Attack
-- Fire
+- Fire Ignite
 
 Explosive Concoction
 - Attack
@@ -164,6 +229,10 @@ Explosive Trap
 
 Exsanguinate
 - Spell
-- Physical
+- Physical Dot
+
+Eye of Winter
+- Spell
+- Cold
 
 F ...
