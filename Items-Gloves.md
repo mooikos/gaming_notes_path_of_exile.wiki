@@ -27,7 +27,7 @@
   </tr>
   <tr>
     <td>+ life + energy_shield</td>
-    <td>(78 / xx)</td>
+    <td>(xx)</td>
   </tr>
   <tr>
     <td>+ life + (armour / evasion)</td>
