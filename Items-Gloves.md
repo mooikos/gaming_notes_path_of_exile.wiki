@@ -26,6 +26,10 @@
     <td>(44)</td>
   </tr>
   <tr>
+    <td>+ life + energy_shield</td>
+    <td>(78 / xx)</td>
+  </tr>
+  <tr>
     <td>+ life + (armour / evasion)</td>
     <td>(46)</td>
   </tr>
