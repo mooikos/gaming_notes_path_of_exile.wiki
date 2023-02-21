@@ -7,7 +7,7 @@
   </tr>
   <tr>
     <td>+1 (all / cold / fire / lightning / physical)_level_spell_skills</td>
-    <td>(xx)</td>
+    <td>(xx) (+3)</td>
   </tr>
   <tr>
     <td>% physical_damage</td>
