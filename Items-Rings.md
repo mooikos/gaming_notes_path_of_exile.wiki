@@ -33,6 +33,10 @@
     <th></th>
   </tr>
   <tr>
+    <td>% all rest</td>
+    <td>(xx / xx / xx)</td>
+  </tr>
+  <tr>
     <td>% chaos_resistence</td>
     <td>(81 / xx / xx / xx)</td>
   </tr>
@@ -41,7 +45,7 @@
     <td>(84 / 72 / xx / xx)</td>
   </tr>
   <tr>
-    <td>+ (strength / dexterity / intelligence)</td>
+    <td>+ strength / dexterity / intelligence</td>
     <td>(82 / 74 / xx)</td>
   </tr>
   <tr>
