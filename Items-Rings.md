@@ -33,7 +33,7 @@
     <th></th>
   </tr>
   <tr>
-    <td>% all rest</td>
+    <td>% all resistences</td>
     <td>(xx / xx / xx)</td>
   </tr>
   <tr>
