@@ -41,7 +41,7 @@
     <td>(84 / 72 / xx / xx)</td>
   </tr>
   <tr>
-    <td>+ strength</td>
+    <td>+ (strength / dexterity / intelligence)</td>
     <td>(82 / 74 / xx)</td>
   </tr>
   <tr>
