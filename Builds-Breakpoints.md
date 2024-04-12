@@ -1,0 +1,1 @@
+[% increased maximum life](Stat-Percentage-Increased-Maximum-Life)
