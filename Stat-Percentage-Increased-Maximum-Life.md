@@ -91,7 +91,8 @@
 - marauder / templar
 
 [Written in Blood](https://www.poewiki.net/wiki/Written_in_Blood)
-- shadow / witch
+- shadow
+- witch
 
 
 
