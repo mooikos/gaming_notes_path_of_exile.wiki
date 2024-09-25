@@ -4,6 +4,20 @@
 
 ### Main Leagues
 
+Bestiary
+- **Imprint Magic Items**
+- **Make an Item 6-Link** (rare)
+- **Create 6-Link Rare Items**
+- **Create 23% Quality Corrupted Gems**
+- **Add Mods to Influenced Items**
+- **Preview Currency Usage** ("Hinekora's Lock")
+- Crafting Add/Remove
+- Unique Maps
+- Talismans
+- Aspect Items
+- Random Meta Crafting Mod (rare)
+- Flask Mods
+
 Delirium
 - **Cluster Jewels**
 - Delirium Orbs
