@@ -18,6 +18,11 @@ Bestiary
 - Random Meta Crafting Mod (rare)
 - Flask Mods
 
+Blight
+- **Oils**
+- Blighted Maps
+- Anoint-able Other Unique Crafting
+
 Delirium
 - **Cluster Jewels**
 - Delirium Orbs
@@ -31,7 +36,7 @@ Invasion
 ### Support Leagues
 
 Essence
-- Crafting
+- T2 Crafting
 
 Rogue Exiles
 - (?) Many Rogue Specific Rewards ...
