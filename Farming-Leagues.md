@@ -32,3 +32,6 @@ Invasion
 
 Essence
 - Crafting
+
+Rogue Exiles
+- (?) Many Rogue Specific Rewards ...
