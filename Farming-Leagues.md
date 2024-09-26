@@ -27,6 +27,12 @@ Delirium
 - **Cluster Jewels**
 - Delirium Orbs
 
+Heist
+- **Orbs Enchantments Weapon/Armour**
+- Thief Trinket (Heist Rewards Upgrades)
+- Heist Bases
+- Replica Items
+
 Invasion
 - **Double Corruption Gem**
 - Double Corruption
