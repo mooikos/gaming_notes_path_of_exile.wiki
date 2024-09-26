@@ -20,6 +20,7 @@ Bestiary
 
 Betrayal
 - **Veiled Items**
+- **Veiled Orbs**
 - Betrayal Mods
 
 Blight
@@ -52,6 +53,7 @@ Invasion
 - Full white-sockets item
 
 Legion
+- **Incubators**
 - Legion Splinters / Timeless Emblems
 - Timeless Jewels
 
@@ -69,19 +71,19 @@ Ultimatum
 Beyond
 - **Tainted Currency**
 
-Essence
+[Essence](https://www.poewiki.net/wiki/Essence)
 - T2 Crafting
 
-Rogue Exiles
+[Rogue Exiles](https://www.poewiki.net/wiki/Rogue_exile)
 - (?) Many Rogue Specific Rewards ...
 
-Scarabs
+[Scarabs](https://www.poewiki.net/wiki/Scarab)
 - **Scarabs**
 
-Strongboxes
+[Strongboxes](https://www.poewiki.net/wiki/Strongbox)
 - **iLVL 86 Bases**
 
-Torment
+[Torment](https://www.poewiki.net/wiki/Tormented_spirit)
 - Extra Rare Drops
 
 ### Links
