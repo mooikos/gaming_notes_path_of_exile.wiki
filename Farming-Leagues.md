@@ -18,6 +18,9 @@ Bestiary
 - Random Meta Crafting Mod (rare)
 - Flask Mods
 
+Betrayal
+- **Veiled Items**
+
 Blight
 - **Oils**
 - Blighted Maps
