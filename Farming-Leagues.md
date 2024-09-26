@@ -51,6 +51,10 @@ Invasion
 - Incursion Mods
 - Full white-sockets item
 
+Legion
+- Legion Splinters / Timeless Emblems
+- Timeless Jewels
+
 Ritual
 - **Omens**
 - Corpse Items
@@ -79,3 +83,7 @@ Strongboxes
 
 Torment
 - Extra Rare Drops
+
+### Links
+
+[drop restricted items](https://www.poewiki.net/wiki/Drop-restricted_item#List_of_drop-restricted_items)
