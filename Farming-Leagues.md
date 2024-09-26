@@ -50,11 +50,17 @@ Ultimatum
 
 ### Support Leagues
 
+Beyond
+- **Tainted Currency**
+
 Essence
 - T2 Crafting
 
 Rogue Exiles
 - (?) Many Rogue Specific Rewards ...
+
+Scarabs
+- **Scarabs**
 
 Torment
 - Extra Rare Drops
