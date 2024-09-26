@@ -20,15 +20,21 @@ Bestiary
 
 Betrayal
 - **Veiled Items**
+- Betrayal Mods
 
 Blight
 - **Oils**
 - Blighted Maps
 - Anoint-able Other Unique Crafting
 
+Breach
+- Breach Splinters / Breachstones
+- Breach Rings
+
 Delirium
 - **Cluster Jewels**
 - Delirium Orbs
+- Simulacrum Splinters / Simulacrum
 
 Delve
 - **Fossil Crafting**
