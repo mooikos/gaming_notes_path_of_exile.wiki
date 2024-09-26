@@ -39,6 +39,11 @@ Invasion
 - Incursion Mods
 - Full white-sockets item
 
+Ritual
+- **Omens**
+- Corpse Items
+- Ritual Bases
+
 Ultimatum
 - **Catalysts**
 - Inscribed Ultimatum (Mirroring Items, Double Currency/Divination, Unique Swaps)
@@ -50,3 +55,6 @@ Essence
 
 Rogue Exiles
 - (?) Many Rogue Specific Rewards ...
+
+Torment
+- Extra Rare Drops
