@@ -27,6 +27,9 @@ Delirium
 - **Cluster Jewels**
 - Delirium Orbs
 
+Delve
+- **Fossil Crafting**
+
 Heist
 - **Heist Enchantments Weapon/Armour**
 - Thief Trinket (Heist Rewards Upgrades)
@@ -61,6 +64,9 @@ Rogue Exiles
 
 Scarabs
 - **Scarabs**
+
+Strongboxes
+- **iLVL 86 Bases**
 
 Torment
 - Extra Rare Drops
