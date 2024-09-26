@@ -28,7 +28,7 @@ Delirium
 - Delirium Orbs
 
 Heist
-- **Orbs Enchantments Weapon/Armour**
+- **Heist Enchantments Weapon/Armour**
 - Thief Trinket (Heist Rewards Upgrades)
 - Heist Bases
 - Replica Items
@@ -38,6 +38,10 @@ Invasion
 - Double Corruption
 - Incursion Mods
 - Full white-sockets item
+
+Ultimatum
+- **Catalysts**
+- Inscribed Ultimatum (Mirroring Items, Double Currency/Divination, Unique Swaps)
 
 ### Support Leagues
 
