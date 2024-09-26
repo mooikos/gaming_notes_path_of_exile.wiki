@@ -1,24 +1,24 @@
 ### transportation
 
-5 aisling / gravicious
-4 jorgin / korell / leo / vorici
-3 cameria / guff / hillock/ riker / vagan
+- 5 aisling / gravicious
+- 4 jorgin / korell / leo / vorici
+- 3 cameria / guff / hillock/ riker / vagan
 
 ### fortification
 
-5 aisling / gravicious
-4 cameria / tora
-3 guff / haku / it_that_fled / jorgin / korell / vagan
+- 5 aisling / gravicious
+- 4 cameria / tora
+- 3 guff / haku / it_that_fled / jorgin / korell / vagan
 
 ### research
 
-4 korell / tora / vagan
-3 elreon / guff / it_that_fled / janus / leo / rin / vorici
+- 4 korell / tora / vagan
+- 3 elreon / guff / it_that_fled / janus / leo / rin / vorici
 
 ### intervention
 
-4 gravicious / rin
-3 elreon / haku / janus / korell / riker / tora / vagan
+- 4 gravicious / rin
+- 3 elreon / haku / janus / korell / riker / tora / vagan
 
 ## original scores
 
