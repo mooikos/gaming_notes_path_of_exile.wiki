@@ -4,7 +4,11 @@
 
 ### Main Leagues
 
-Bestiary
+[Abyss](https://www.poewiki.net/wiki/Abyss)
+- **Stygian Vise / Abyss Jewels**
+- Abyssal Socket Items
+
+[Bestiary](https://www.poewiki.net/wiki/Beastcrafting)
 - **Imprint Magic Items**
 - **Make an Item 6-Link** (rare)
 - **Create 6-Link Rare Items**
@@ -18,57 +22,69 @@ Bestiary
 - Random Meta Crafting Mod (rare)
 - Flask Mods
 
-Betrayal
+[Betrayal](https://www.poewiki.net/wiki/Immortal_Syndicate)
 - **Veiled Items**
 - **Veiled Orbs**
 - Betrayal Mods
 
-Blight
+[Blight](https://www.poewiki.net/wiki/Blight_(game_mechanic))
 - **Oils**
 - Blighted Maps
 - Anoint-able Other Unique Crafting
 
-Breach
+[Breach](https://www.poewiki.net/wiki/Breach)
 - Breach Splinters / Breachstones
 - Breach Rings
 
-Delirium
+[Delirium](https://www.poewiki.net/wiki/Delirium)
 - **Cluster Jewels**
 - Delirium Orbs
 - Simulacrum Splinters / Simulacrum
 
-Delve
+[Delve](https://www.poewiki.net/wiki/Delve)
 - **Fossil Crafting**
 
-Heist
+[Expedition](https://www.poewiki.net/wiki/Expedition)
+- **Uniques Gambling**
+- Expedition Crafting
+- Haggle Currencies/Items
+- Expedition Artifacts
+- Ward Bases
+
+[Harvest](https://www.poewiki.net/wiki/Harvest)
+- **Harvest Crafting (Reforge "Including")**
+- Harvest Enchantments
+- Lifeforce
+
+[Heist](https://www.poewiki.net/wiki/Heist)
 - **Heist Enchantments Weapon/Armour**
 - Thief Trinket (Heist Rewards Upgrades)
 - Heist Bases
 - Replica Items
 
-Invasion
+[Incursion](https://www.poewiki.net/wiki/Temporal_incursion)
 - **Double Corruption Gem**
 - Double Corruption
 - Incursion Mods
 - Full white-sockets item
 
-Legion
+[Legion](https://www.poewiki.net/wiki/Legion)
 - **Incubators**
 - Legion Splinters / Timeless Emblems
 - Timeless Jewels
 
-Ritual
+[Ritual](https://www.poewiki.net/wiki/Ritual)
 - **Omens**
 - Corpse Items
 - Ritual Bases
 
-Ultimatum
+[Ultimatum](https://www.poewiki.net/wiki/Ultimatum)
 - **Catalysts**
 - Inscribed Ultimatum (Mirroring Items, Double Currency/Divination, Unique Swaps)
 
 ### Support Leagues
 
-Beyond
+[Beyond](https://www.poewiki.net/wiki/Beyond_demon)
 - **Tainted Currency**
 
 [Essence](https://www.poewiki.net/wiki/Essence)
