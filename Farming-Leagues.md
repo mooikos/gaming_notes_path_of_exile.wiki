@@ -90,6 +90,10 @@
 [Essence](https://www.poewiki.net/wiki/Essence)
 - T2 Crafting
 
+[Harbinger](https://www.poewiki.net/wiki/Harbinger)
+- **Currencies**
+- Harbinger Items
+
 [Rogue Exiles](https://www.poewiki.net/wiki/Rogue_exile)
 - (?) Many Rogue Specific Rewards ...
 
